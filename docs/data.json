@@ -1,94 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-22T17:16:03.216521+00:00",
-      "event_id": "27950849106",
-      "repo": "RoumiItsMe/hlidaci-pes",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:52.182759+00:00",
-      "event_id": "27975190035",
-      "repo": "aliexpressgood585/spacehub",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:52.448808+00:00",
-      "event_id": "27975190027",
-      "repo": "Eolaloe/bg3-nexus-uuid-db",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:52.824082+00:00",
-      "event_id": "27975190012",
-      "repo": "michaelspeed/michaelspeed",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:53.100274+00:00",
-      "event_id": "27975189989",
-      "repo": "jdx/mise-versions",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:53.391989+00:00",
-      "event_id": "27975189982",
-      "repo": "nataavila1407-maker/citas-dian",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:53.645596+00:00",
-      "event_id": "27975189975",
-      "repo": "JetragonRider/reddit-monitor",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T22:38:53.967307+00:00",
-      "event_id": "27975190453",
-      "repo": "junghwan1570/kr-iptv",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-22T22:38:54.250071+00:00",
       "event_id": "27975190382",
       "repo": "LopezRod777/mexico-fire-record",
@@ -2199,12 +2111,100 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:53.377820+00:00",
+      "event_id": "28664249872",
+      "repo": "tony252/vibe-dashboard",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:53.773175+00:00",
+      "event_id": "28664249983",
+      "repo": "kherrick/lobsters",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": true,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:54.300315+00:00",
+      "event_id": "28664249984",
+      "repo": "estebancobo-dot/tennis-biomechanics",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:54.598167+00:00",
+      "event_id": "28664249999",
+      "repo": "lolipopsing/lolipop",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:54.877169+00:00",
+      "event_id": "28664250017",
+      "repo": "Prochargedbeast-5/chrome-hearts-monitor",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:55.175170+00:00",
+      "event_id": "28664250023",
+      "repo": "archomarkhames-arch/rslan-app",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:55.341242+00:00",
+      "event_id": "28664250033",
+      "repo": "Kashyapper/velocity_sports",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T21:03:55.763916+00:00",
+      "event_id": "28664249909",
+      "repo": "y-hirayama23/verdy-watch",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 32968,
-    "total_alerts": 2995,
-    "cycles_run": 393,
-    "last_updated": "2026-11-29T12:50:23.271458+00:00"
+    "total_events_seen": 33043,
+    "total_alerts": 3003,
+    "cycles_run": 394,
+    "last_updated": "2026-11-29T21:03:56.048325+00:00"
   }
 }
