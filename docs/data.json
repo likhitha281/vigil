@@ -1,39 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-22T17:16:02.279338+00:00",
-      "event_id": "27950849033",
-      "repo": "testblyed-png/signal-radar",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T17:16:02.563373+00:00",
-      "event_id": "27950848718",
-      "repo": "CarlosGomezS/mesa-de-valor",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-22T17:16:02.887538+00:00",
-      "event_id": "27950849188",
-      "repo": "lazumo/zz-gym-tracker",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-22T17:16:03.216521+00:00",
       "event_id": "27950849106",
       "repo": "RoumiItsMe/hlidaci-pes",
@@ -2199,12 +2166,45 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T12:50:22.322313+00:00",
+      "event_id": "28628074358",
+      "repo": "marraknas/Doomsday",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T12:50:22.686208+00:00",
+      "event_id": "28628074347",
+      "repo": "Avuii/Avuii",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-11-29T12:50:22.976404+00:00",
+      "event_id": "28628074295",
+      "repo": "colinheinz07-spec/Wetter-App-Mobile",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 32892,
-    "total_alerts": 2992,
-    "cycles_run": 392,
-    "last_updated": "2026-11-29T03:51:54.026371+00:00"
+    "total_events_seen": 32968,
+    "total_alerts": 2995,
+    "cycles_run": 393,
+    "last_updated": "2026-11-29T12:50:23.271458+00:00"
   }
 }
