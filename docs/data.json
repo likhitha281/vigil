@@ -1,83 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-25T23:25:43.485623+00:00",
-      "event_id": "28267227078",
-      "repo": "Rodantmat/melaleuca-orders",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-25T23:25:43.882068+00:00",
-      "event_id": "28267227198",
-      "repo": "Entity4O4/CNCVerse-Bridge",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-25T23:25:44.302059+00:00",
-      "event_id": "28267227210",
-      "repo": "ricardocarvalheiro/waterfox-g6-2-2-clone",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-25T23:25:44.819647+00:00",
-      "event_id": "28267227216",
-      "repo": "rwalwan/fantasybasketball",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-25T23:25:45.176852+00:00",
-      "event_id": "28267227260",
-      "repo": "the-omega-institute/trureturing-live",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T05:15:31.426296+00:00",
-      "event_id": "28291480823",
-      "repo": "sirmotors4-questionarios/ocorrencias",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T05:15:31.858805+00:00",
-      "event_id": "28291480842",
-      "repo": "Vedant-x/ATLAS",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-26T05:15:32.261011+00:00",
       "event_id": "28291480957",
       "repo": "bp111301/bp-sports",
@@ -2199,12 +2122,89 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:20.717874+00:00",
+      "event_id": "29137460072",
+      "repo": "nbbbnbbb/switchbot-climate",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:21.127478+00:00",
+      "event_id": "29137460062",
+      "repo": "Yaaaccc/gym",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:21.489963+00:00",
+      "event_id": "29137459910",
+      "repo": "ehoodor-prog/ashkelon-surf-forecast_10-26",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:21.865987+00:00",
+      "event_id": "29137459848",
+      "repo": "idontloveyou727/TornTravelforjp",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:22.265056+00:00",
+      "event_id": "29137459832",
+      "repo": "Raphydoc/scorecard",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:22.577556+00:00",
+      "event_id": "29137459822",
+      "repo": "santiagopereyra-code/elgranviajecito-web",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-04T18:35:22.902793+00:00",
+      "event_id": "29137459808",
+      "repo": "horannabi/chitest",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 33609,
-    "total_alerts": 3090,
-    "cycles_run": 401,
-    "last_updated": "2026-12-04T09:51:38.172700+00:00"
+    "total_events_seen": 33685,
+    "total_alerts": 3097,
+    "cycles_run": 402,
+    "last_updated": "2026-12-04T18:35:23.292981+00:00"
   }
 }
