@@ -1,83 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-26T05:15:35.907927+00:00",
-      "event_id": "28291480950",
-      "repo": "dungmao2023-art/DUngoff",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T05:15:36.297753+00:00",
-      "event_id": "28291481146",
-      "repo": "krubk12-collab/bangkho-watch",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T05:15:36.744992+00:00",
-      "event_id": "28291481167",
-      "repo": "hammandzamal-ctrl/f1-news-bot",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T15:32:01.292136+00:00",
-      "event_id": "28331795653",
-      "repo": "SiyalAir-Logistics/SiyalAir-Intelligence",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T15:32:01.738841+00:00",
-      "event_id": "28331795736",
-      "repo": "Kong-Mustard/vfr-planner",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T15:32:02.089532+00:00",
-      "event_id": "28331795120",
-      "repo": "longge83/DailyIPTV",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-26T15:32:02.634399+00:00",
-      "event_id": "28331795814",
-      "repo": "Nice8755/ZanBooster",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-26T15:32:03.082953+00:00",
       "event_id": "28331795841",
       "repo": "gabrieldourado-tech/esteira-oxigenacao",
@@ -2199,12 +2122,89 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:47.427649+00:00",
+      "event_id": "29200217203",
+      "repo": "angemevo/Blueprint_Academy",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:47.798257+00:00",
+      "event_id": "29200216728",
+      "repo": "himadrijunior/himadrijunior",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:48.137197+00:00",
+      "event_id": "29200217125",
+      "repo": "AfterDark1000/iipike-site",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:48.999362+00:00",
+      "event_id": "29200216637",
+      "repo": "Blockchains/policypilot-monad",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:49.357777+00:00",
+      "event_id": "29200216546",
+      "repo": "itsandresortiz/transmi-live",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:49.703884+00:00",
+      "event_id": "29200216492",
+      "repo": "minebuster125-art/Autotrade",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-05T09:37:50.087572+00:00",
+      "event_id": "29200216438",
+      "repo": "takashikamei2504-sys/tk-keirin-lab",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 33766,
-    "total_alerts": 3104,
-    "cycles_run": 403,
-    "last_updated": "2026-12-05T01:28:45.382515+00:00"
+    "total_events_seen": 33844,
+    "total_alerts": 3111,
+    "cycles_run": 404,
+    "last_updated": "2026-12-05T09:37:50.520177+00:00"
   }
 }
