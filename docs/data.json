@@ -1,94 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-28T09:39:41.791427+00:00",
-      "event_id": "28507462206",
-      "repo": "ststats/badges",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T09:39:42.088846+00:00",
-      "event_id": "28507462292",
-      "repo": "qq2641205717-tech/bark-alert",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T17:53:19.893079+00:00",
-      "event_id": "28543317506",
-      "repo": "wjdtks255-lgtm/Gateio_signal",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T17:53:20.232247+00:00",
-      "event_id": "28543317552",
-      "repo": "Kinslauer/Jaymo-s-Powerpack",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T17:53:20.510574+00:00",
-      "event_id": "28543317473",
-      "repo": "rebienalddev/NasIoPing",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T17:53:20.825700+00:00",
-      "event_id": "28543317708",
-      "repo": "Soufyan-01/huurbot",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T23:11:28.905065+00:00",
-      "event_id": "28567087380",
-      "repo": "azataslan065-png/skorbord",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-28T23:11:29.324665+00:00",
-      "event_id": "28567087387",
-      "repo": "dfsstartinglineups/nbastartingingfive",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-28T23:11:29.872539+00:00",
       "event_id": "28567087407",
       "repo": "chaldo420-pixel/sharp-lines-board",
@@ -2199,12 +2111,100 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:56.228049+00:00",
+      "event_id": "29337741342",
+      "repo": "manish-g-p/manish-g-p",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:56.754302+00:00",
+      "event_id": "29337741349",
+      "repo": "markup-ux/knowthevote",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:57.215380+00:00",
+      "event_id": "29337741387",
+      "repo": "eli0shin/horde",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": true,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:58.037756+00:00",
+      "event_id": "29337741399",
+      "repo": "nori-creator/catchwords-ios",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:58.466936+00:00",
+      "event_id": "29337741429",
+      "repo": "math-blocks/math-blocks",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": true,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:59.173252+00:00",
+      "event_id": "29337741492",
+      "repo": "LIH-Jr/LIH-Jr",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:20:59.615664+00:00",
+      "event_id": "29337741565",
+      "repo": "crb0229/backyard-weather",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-06T17:21:00.211966+00:00",
+      "event_id": "29337741568",
+      "repo": "Teemotaij/KalshiWatch",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 34087,
-    "total_alerts": 3152,
-    "cycles_run": 407,
-    "last_updated": "2026-12-06T08:26:04.589378+00:00"
+    "total_events_seen": 34168,
+    "total_alerts": 3160,
+    "cycles_run": 408,
+    "last_updated": "2026-12-06T17:21:00.672500+00:00"
   }
 }
