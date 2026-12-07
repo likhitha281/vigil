@@ -1,72 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-29T03:51:51.965133+00:00",
-      "event_id": "28588520654",
-      "repo": "victormfsilva/ps5-chile-monitor",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T03:51:52.225582+00:00",
-      "event_id": "28588520662",
-      "repo": "instarrys-bit/default",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T03:51:52.521558+00:00",
-      "event_id": "28588520689",
-      "repo": "srhady/willow-event",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T03:51:52.797230+00:00",
-      "event_id": "28588520690",
-      "repo": "cao-pinto/union.diersbach-zisterne",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T03:51:53.050509+00:00",
-      "event_id": "28588520691",
-      "repo": "MatheusM4160/MatheusM4160",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T03:51:53.281936+00:00",
-      "event_id": "28588520755",
-      "repo": "iljakurguzov/pigu-feed",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-29T03:51:53.530907+00:00",
       "event_id": "28588520867",
       "repo": "rhzhang1007-sys/Fundproject",
@@ -2199,12 +2133,78 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:31.180772+00:00",
+      "event_id": "29430898004",
+      "repo": "gttome/Daily-AI-Brief-Compiler",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:32.653887+00:00",
+      "event_id": "29430898074",
+      "repo": "Thisara404/Thisara404",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:33.165672+00:00",
+      "event_id": "29430898084",
+      "repo": "maeda0404/ome-safety-weather",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:33.662541+00:00",
+      "event_id": "29430898094",
+      "repo": "drugpad/meteochampignon",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:34.140718+00:00",
+      "event_id": "29430898146",
+      "repo": "Radon999/radon-player",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-07T15:59:34.618053+00:00",
+      "event_id": "29430898252",
+      "repo": "ozmone/buswatch",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 34333,
-    "total_alerts": 3185,
-    "cycles_run": 410,
-    "last_updated": "2026-12-07T04:28:30.432249+00:00"
+    "total_events_seen": 34417,
+    "total_alerts": 3191,
+    "cycles_run": 411,
+    "last_updated": "2026-12-07T15:59:35.083013+00:00"
   }
 }
