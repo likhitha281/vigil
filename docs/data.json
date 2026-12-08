@@ -1,39 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-11-29T03:51:53.530907+00:00",
-      "event_id": "28588520867",
-      "repo": "rhzhang1007-sys/Fundproject",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T12:50:22.322313+00:00",
-      "event_id": "28628074358",
-      "repo": "marraknas/Doomsday",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-11-29T12:50:22.686208+00:00",
-      "event_id": "28628074347",
-      "repo": "Avuii/Avuii",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-11-29T12:50:22.976404+00:00",
       "event_id": "28628074295",
       "repo": "colinheinz07-spec/Wetter-App-Mobile",
@@ -2199,12 +2166,45 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-08T04:52:49.780930+00:00",
+      "event_id": "29482376720",
+      "repo": "arlerymatthis/bisonfut-_trafic",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-08T04:52:50.367900+00:00",
+      "event_id": "29482376716",
+      "repo": "Zynfire/darkfire-stonks",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-08T04:52:50.781575+00:00",
+      "event_id": "29482376611",
+      "repo": "choiyonghan/fconlineV2",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 34417,
-    "total_alerts": 3191,
-    "cycles_run": 411,
-    "last_updated": "2026-12-07T15:59:35.083013+00:00"
+    "total_events_seen": 34493,
+    "total_alerts": 3194,
+    "cycles_run": 412,
+    "last_updated": "2026-12-08T04:52:51.359770+00:00"
   }
 }
