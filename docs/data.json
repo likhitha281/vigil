@@ -1,83 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-06T08:26:00.286403+00:00",
-      "event_id": "29299621426",
-      "repo": "anhtranhai835/trume",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:00.666145+00:00",
-      "event_id": "29299621402",
-      "repo": "Ditmar/leetcode-spa",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:00.970152+00:00",
-      "event_id": "29299621373",
-      "repo": "tjrdlsck/tube-sorter",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:01.278564+00:00",
-      "event_id": "29299621364",
-      "repo": "LiliaFramework/Lilia",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:01.568068+00:00",
-      "event_id": "29299621338",
-      "repo": "qixiaoyuang/qixiaoyuanboke",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:01.849173+00:00",
-      "event_id": "29299621320",
-      "repo": "csspace183/tgtype",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T08:26:02.168976+00:00",
-      "event_id": "29299621299",
-      "repo": "dilsoncolman/task-assignment-tool",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-06T08:26:02.465477+00:00",
       "event_id": "29299621230",
       "repo": "DJB5001/opsuchtinfo",
@@ -2199,12 +2122,89 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:27.014075+00:00",
+      "event_id": "30375498164",
+      "repo": "arhan09/macrointel",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:27.417463+00:00",
+      "event_id": "30375498129",
+      "repo": "dhotink-source/prozorro-smarttender-agent",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:27.794446+00:00",
+      "event_id": "30375498093",
+      "repo": "maddieprole-coder/TradeBot",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:28.103496+00:00",
+      "event_id": "30375498062",
+      "repo": "ZainSomji/ncaab-lines",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:28.436166+00:00",
+      "event_id": "30375498027",
+      "repo": "Goodideax/open-math-agents",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:28.738532+00:00",
+      "event_id": "30375497987",
+      "repo": "keyrunnftart/nothing-here-moves-watcher",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T22:50:29.059614+00:00",
+      "event_id": "30375497953",
+      "repo": "dd/futility-ui",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 35612,
-    "total_alerts": 3338,
-    "cycles_run": 426,
-    "last_updated": "2026-12-16T15:44:02.926832+00:00"
+    "total_events_seen": 35695,
+    "total_alerts": 3345,
+    "cycles_run": 427,
+    "last_updated": "2026-12-16T22:50:29.423223+00:00"
   }
 }
