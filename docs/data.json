@@ -1,50 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-05T18:33:12.078816+00:00",
-      "event_id": "29238710437",
-      "repo": "maedayuuki0706-creator/-AI",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-05T18:33:12.334936+00:00",
-      "event_id": "29238710494",
-      "repo": "scooter861013-andris/epg",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-05T18:33:12.609976+00:00",
-      "event_id": "29238710500",
-      "repo": "Freeesta/mzlab",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-05T18:33:12.885069+00:00",
-      "event_id": "29238710596",
-      "repo": "zededez/test-se-Zdendou",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-05T18:33:13.135370+00:00",
       "event_id": "29238710616",
       "repo": "VecorDEV/dati-finanziari",
@@ -2199,12 +2155,56 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T04:49:38.668858+00:00",
+      "event_id": "30304287945",
+      "repo": "NeurometricAI/status",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T04:49:39.056162+00:00",
+      "event_id": "30304288634",
+      "repo": "WelcomeToYourGalaxy/culprits-tiles-more",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T04:49:39.335321+00:00",
+      "event_id": "30304288638",
+      "repo": "trepet07186-eng/tg-web-reader",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": true,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-16T04:49:40.784237+00:00",
+      "event_id": "30304288687",
+      "repo": "kikiehhh/bayu-projek",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 35452,
-    "total_alerts": 3322,
-    "cycles_run": 424,
-    "last_updated": "2026-12-15T10:28:20.412180+00:00"
+    "total_events_seen": 35528,
+    "total_alerts": 3326,
+    "cycles_run": 425,
+    "last_updated": "2026-12-16T04:49:41.080827+00:00"
   }
 }
