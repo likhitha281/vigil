@@ -1,83 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-06T23:29:55.955381+00:00",
-      "event_id": "29364324921",
-      "repo": "OgdenThomas/freesub",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:56.349360+00:00",
-      "event_id": "29364324936",
-      "repo": "JerryTsai0603/AI-News",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:56.701427+00:00",
-      "event_id": "29364324937",
-      "repo": "adnanadrianus/AutoGreen",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:57.006271+00:00",
-      "event_id": "29364324943",
-      "repo": "arkndjl/website",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:57.329571+00:00",
-      "event_id": "29364325196",
-      "repo": "ertjona/tsmc-adr-premium",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:57.602083+00:00",
-      "event_id": "29364324568",
-      "repo": "zkk00011223366-source/dsh-wake-ci",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-06T23:29:57.886174+00:00",
-      "event_id": "29364325054",
-      "repo": "aw4e/aw4e",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-06T23:29:58.197120+00:00",
       "event_id": "29364325071",
       "repo": "reidhanei06/reidhanei06",
@@ -2199,12 +2122,89 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:03.362708+00:00",
+      "event_id": "30420090041",
+      "repo": "aruimclasilva-tech/focos-calor-portugal",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:03.857834+00:00",
+      "event_id": "30420090000",
+      "repo": "andrealtavilla/mitzpe-haolam",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:04.409054+00:00",
+      "event_id": "30420089989",
+      "repo": "iAWebDemos/CVMF-Web",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:04.933055+00:00",
+      "event_id": "30420090517",
+      "repo": "open-telemetry/shared-workflows",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:05.330059+00:00",
+      "event_id": "30420089908",
+      "repo": "victormoreno172-sys/picks-dorados",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:05.792189+00:00",
+      "event_id": "30420089946",
+      "repo": "Pan1kajkeew/itl-engineer",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-17T09:13:06.162425+00:00",
+      "event_id": "30420089955",
+      "repo": "Work-Takahashi/leak-bot",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 35778,
-    "total_alerts": 3361,
-    "cycles_run": 428,
-    "last_updated": "2026-12-17T02:56:30.321090+00:00"
+    "total_events_seen": 35859,
+    "total_alerts": 3368,
+    "cycles_run": 429,
+    "last_updated": "2026-12-17T09:13:06.606149+00:00"
   }
 }
