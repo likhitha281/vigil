@@ -1,50 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-19T05:32:04.666133+00:00",
-      "event_id": "30606732586",
-      "repo": "pmcao/open-math-agents",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:04.971024+00:00",
-      "event_id": "30606732589",
-      "repo": "codepetca/zero",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:05.368712+00:00",
-      "event_id": "30606732607",
-      "repo": "eyayq/eliv",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:05.663363+00:00",
-      "event_id": "30606732629",
-      "repo": "tsow9/minecraft_be_livemap",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-19T05:32:05.958863+00:00",
       "event_id": "30606732653",
       "repo": "Yubi70/XSTvsXQQ",
@@ -2199,12 +2155,56 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T23:37:43.996978+00:00",
+      "event_id": "30998822156",
+      "repo": "danigardel/AGENTE-CARTERA",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T23:37:44.288324+00:00",
+      "event_id": "30998822357",
+      "repo": "OnurByte/OmaMonero",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T23:37:44.633376+00:00",
+      "event_id": "30998822430",
+      "repo": "mpg603/mpg",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T23:37:44.891348+00:00",
+      "event_id": "30998822462",
+      "repo": "franciscomorgadotobar-crypto/web-primerodemayo",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 37880,
-    "total_alerts": 3681,
-    "cycles_run": 454,
-    "last_updated": "2026-12-22T18:35:43.675307+00:00"
+    "total_events_seen": 37958,
+    "total_alerts": 3685,
+    "cycles_run": 455,
+    "last_updated": "2026-12-22T23:37:45.230668+00:00"
   }
 }
