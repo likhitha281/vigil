@@ -1,50 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-19T05:32:03.322289+00:00",
-      "event_id": "30606732401",
-      "repo": "tuist/tuist",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:03.690913+00:00",
-      "event_id": "30606732431",
-      "repo": "shahiraj9623-hub/halftrend-bot",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:04.043133+00:00",
-      "event_id": "30606732461",
-      "repo": "Spencer-Pessy/pitchiq",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-19T05:32:04.358032+00:00",
-      "event_id": "30606732535",
-      "repo": "DuckOnDesk/naver-booking-monitor",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-19T05:32:04.666133+00:00",
       "event_id": "30606732586",
       "repo": "pmcao/open-math-agents",
@@ -2199,12 +2155,56 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T18:35:42.380239+00:00",
+      "event_id": "30979131383",
+      "repo": "architkansra/Telegram",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T18:35:42.718782+00:00",
+      "event_id": "30979131549",
+      "repo": "berkaycetnkaya/fashfed-price-tracker",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T18:35:43.036739+00:00",
+      "event_id": "30979131586",
+      "repo": "jamshidzee-commits/bot-1",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-22T18:35:43.324453+00:00",
+      "event_id": "30979131675",
+      "repo": "r4m4nxd/ramanFX",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 37791,
-    "total_alerts": 3677,
-    "cycles_run": 453,
-    "last_updated": "2026-12-22T11:54:15.183169+00:00"
+    "total_events_seen": 37880,
+    "total_alerts": 3681,
+    "cycles_run": 454,
+    "last_updated": "2026-12-22T18:35:43.675307+00:00"
   }
 }
