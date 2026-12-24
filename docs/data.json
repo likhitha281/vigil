@@ -1,39 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-20T07:27:06.739894+00:00",
-      "event_id": "30726050302",
-      "repo": "artemZiliboba/l2releasenotes",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T07:27:07.097230+00:00",
-      "event_id": "30726050235",
-      "repo": "Border55-repo/KOVA-Companion-Android",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T07:27:07.426836+00:00",
-      "event_id": "30726050197",
-      "repo": "iiaslaraa/iiaslaraa",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-20T07:27:07.703476+00:00",
       "event_id": "30726050196",
       "repo": "tide-elysium/tide",
@@ -2199,12 +2166,45 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T11:05:55.900419+00:00",
+      "event_id": "31145486686",
+      "repo": "pgmtsiw390/Hello0000",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T11:05:56.164836+00:00",
+      "event_id": "31145487056",
+      "repo": "andhale899/ramayan-reels",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T11:05:56.578398+00:00",
+      "event_id": "31145487053",
+      "repo": "tehochess/samuelstocks",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 38360,
-    "total_alerts": 3758,
-    "cycles_run": 460,
-    "last_updated": "2026-12-24T03:33:15.531022+00:00"
+    "total_events_seen": 38437,
+    "total_alerts": 3761,
+    "cycles_run": 461,
+    "last_updated": "2026-12-24T11:05:56.902140+00:00"
   }
 }
