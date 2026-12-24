@@ -1,72 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-20T07:27:07.703476+00:00",
-      "event_id": "30726050196",
-      "repo": "tide-elysium/tide",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T07:27:08.008354+00:00",
-      "event_id": "30726050168",
-      "repo": "lucabonzanni/monitor-treni-bergamo",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T07:27:08.331710+00:00",
-      "event_id": "30726050141",
-      "repo": "anasramdan/dulms-checker",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T07:27:08.655421+00:00",
-      "event_id": "30726050129",
-      "repo": "x-Raul/x-Raul",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T13:37:54.674358+00:00",
-      "event_id": "30754194964",
-      "repo": "konradmakosa/vaillant",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-20T13:37:55.010593+00:00",
-      "event_id": "30754194403",
-      "repo": "codgers3026scepter/Cities-Skylines-II-Ultimate-Mod-Tool",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-20T13:37:55.332110+00:00",
       "event_id": "30754194445",
       "repo": "arkados/lenka-pohanova-to-prehrajto",
@@ -2199,12 +2133,78 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:52.385351+00:00",
+      "event_id": "31173943794",
+      "repo": "imexed-source/Deye",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:52.758958+00:00",
+      "event_id": "31173943756",
+      "repo": "Banause3000/mission-1000-v1-1.",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:55.322544+00:00",
+      "event_id": "31173943978",
+      "repo": "asjio/nextday",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:55.622024+00:00",
+      "event_id": "31173943963",
+      "repo": "afriyoe/ornakuy-sales-robux",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:55.937600+00:00",
+      "event_id": "31173943926",
+      "repo": "shoaibahmedriz-wq/PSX-Tracker",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-24T17:51:56.198325+00:00",
+      "event_id": "31173944266",
+      "repo": "ATH2SALZBURG/Raumluftsteuerung",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 38437,
-    "total_alerts": 3761,
-    "cycles_run": 461,
-    "last_updated": "2026-12-24T11:05:56.902140+00:00"
+    "total_events_seen": 38513,
+    "total_alerts": 3767,
+    "cycles_run": 462,
+    "last_updated": "2026-12-24T17:51:56.455780+00:00"
   }
 }
