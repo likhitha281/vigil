@@ -1,138 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-25T16:57:58.155353+00:00",
-      "event_id": "31274525619",
-      "repo": "noahfinkelstein/resumearena",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:57:58.539999+00:00",
-      "event_id": "31274526105",
-      "repo": "MuncleUscles/keccak-proving",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:57:58.993874+00:00",
-      "event_id": "31274526113",
-      "repo": "otp-com/status.otp.com",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:57:59.370301+00:00",
-      "event_id": "31274525690",
-      "repo": "movilidad-zaragoza/movilidad-zaragoza.github.io",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:57:59.741045+00:00",
-      "event_id": "31274525687",
-      "repo": "zhongzilong/yingcapital-position-monitor",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:00.118830+00:00",
-      "event_id": "31274525680",
-      "repo": "rorororo444-dot/oni-info",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:00.539630+00:00",
-      "event_id": "31274525670",
-      "repo": "luiiizz/luiiizz",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:00.891794+00:00",
-      "event_id": "31274526236",
-      "repo": "zhengxixi1227-tech/japan-vps-watch",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:01.293009+00:00",
-      "event_id": "31274526237",
-      "repo": "pichun21/vcp-stock-tool",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:01.782251+00:00",
-      "event_id": "31274526265",
-      "repo": "T-I-Oak/MyPalette",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T16:58:02.197509+00:00",
-      "event_id": "31274526289",
-      "repo": "cornwall911/rv-winner-scout",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-25T21:50:25.487170+00:00",
-      "event_id": "31296172406",
-      "repo": "CardputerZero/cardputerzero.github.io",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-25T21:50:26.035268+00:00",
       "event_id": "31296171727",
       "repo": "Analyticsguy214/election",
@@ -2199,12 +2067,144 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:32.396538+00:00",
+      "event_id": "31674851897",
+      "repo": "prancw2015/abu-haiba-scanner",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:32.872553+00:00",
+      "event_id": "31674851927",
+      "repo": "MuncleUscles/verified-ethereum",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:33.272645+00:00",
+      "event_id": "31674852007",
+      "repo": "beyzasnm/bddk-haftalik-gorunum",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:33.568666+00:00",
+      "event_id": "31674852049",
+      "repo": "kameplan/minnano_offgrid2",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:33.899524+00:00",
+      "event_id": "31674852064",
+      "repo": "sami4news/n-x7k29",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": true,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:34.246189+00:00",
+      "event_id": "31674852077",
+      "repo": "tercioma/tercioma",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:34.536268+00:00",
+      "event_id": "31674852122",
+      "repo": "StefanMaron/MSDyn365BC.Sandbox.Code.History",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:34.840727+00:00",
+      "event_id": "31674852225",
+      "repo": "ANGELJAFET/IA_TIKTOK",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:35.199351+00:00",
+      "event_id": "31674852232",
+      "repo": "alex-colemankime/xpn-app-update",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:35.495488+00:00",
+      "event_id": "31674852311",
+      "repo": "Santhoshsiddhu75/amul-stock-alert",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:35.790535+00:00",
+      "event_id": "31674852315",
+      "repo": "jiangrong866-ctrl/ai-career-os",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-29T10:18:36.157057+00:00",
+      "event_id": "31674852371",
+      "repo": "salvogeraci030899-wq/Kaiser-Desk",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 39943,
-    "total_alerts": 4023,
-    "cycles_run": 480,
-    "last_updated": "2026-12-29T02:43:11.699595+00:00"
+    "total_events_seen": 40028,
+    "total_alerts": 4035,
+    "cycles_run": 481,
+    "last_updated": "2026-12-29T10:18:36.570430+00:00"
   }
 }
