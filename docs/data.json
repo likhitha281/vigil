@@ -1,72 +1,6 @@
 {
   "alerts": [
     {
-      "timestamp": "2026-12-26T08:12:08.249712+00:00",
-      "event_id": "31343591707",
-      "repo": "tokyo3am/jkkwatcher",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-26T08:12:08.496278+00:00",
-      "event_id": "31343591722",
-      "repo": "Hacker80-creator/job-alert-bot-v3",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-26T08:12:08.767923+00:00",
-      "event_id": "31343592398",
-      "repo": "Morrison-Lab/quarto-callouty-theorem",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-26T08:12:09.150154+00:00",
-      "event_id": "31343591929",
-      "repo": "celeby123/tle-watcher",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-26T08:12:09.455244+00:00",
-      "event_id": "31343591729",
-      "repo": "kalausr8/telegram-hls-recorder",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
-      "timestamp": "2026-12-26T08:12:09.767968+00:00",
-      "event_id": "31343591750",
-      "repo": "cherlo30/simco-market",
-      "actor": "github-actions[bot]",
-      "tier1_reasons": [
-        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
-      ],
-      "tier2_diverged": false,
-      "tier2_secret_findings": []
-    },
-    {
       "timestamp": "2026-12-26T08:12:09.998888+00:00",
       "event_id": "31343591754",
       "repo": "Zynfire/darkfire-stonks",
@@ -2199,12 +2133,78 @@
       ],
       "tier2_diverged": false,
       "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:44.328148+00:00",
+      "event_id": "31839777445",
+      "repo": "anandabh245-rgb/pagepilot",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:44.739638+00:00",
+      "event_id": "31839777455",
+      "repo": "rebwar88/newsAgent",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:45.007852+00:00",
+      "event_id": "31839777458",
+      "repo": "coughlo93/computer_infrastructure_assessment",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:45.313332+00:00",
+      "event_id": "31839777537",
+      "repo": "LilloBarilotto/chiaraguzzone-sito",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:45.628031+00:00",
+      "event_id": "31839777681",
+      "repo": "SandeepAi369/xel-studio",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
+    },
+    {
+      "timestamp": "2026-12-30T19:47:45.901599+00:00",
+      "event_id": "31839777567",
+      "repo": "Theo1984-ai/MLB-DASHBOARD-",
+      "actor": "github-actions[bot]",
+      "tier1_reasons": [
+        "actor 'github-actions[bot]' has pushed to 8+ distinct repos in the last 300s -- possible compromised token / bot burst"
+      ],
+      "tier2_diverged": false,
+      "tier2_secret_findings": []
     }
   ],
   "stats": {
-    "total_events_seen": 40351,
-    "total_alerts": 4071,
-    "cycles_run": 485,
-    "last_updated": "2026-12-30T12:07:40.976540+00:00"
+    "total_events_seen": 40428,
+    "total_alerts": 4077,
+    "cycles_run": 486,
+    "last_updated": "2026-12-30T19:47:46.202724+00:00"
   }
 }
